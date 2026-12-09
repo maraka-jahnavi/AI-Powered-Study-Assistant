@@ -32,7 +32,6 @@ AI-Study-Assistant/
 ├── app.py
 ├── rag_engine.py
 ├── requirements.txt
-├── .env
 ├── .gitignore
 └── README.md
 ```
@@ -42,7 +41,7 @@ AI-Study-Assistant/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/maraka-jahnavi/AI-Powered-Study-Assistant.git
 ```
 
 ### 2. Open the Project Folder
